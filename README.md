@@ -15,4 +15,5 @@ Piętnaście zmian agenta. Każda linijka: prośba, liczba linijek diffa, ile z 
 11. Dodaj pole tekstowe z podpowiedzią „wpisz imie”. Diff: 1 linia. Rozumiem: 1.
 12. Dodaj pole wyboru „zapamietaj mnie”. Diff: 1 linia. Rozumiem: 1.
 13. Dodaj suwak od 0 do 100. Diff: 1 linia. Rozumiem: 1.
-14. Zmień kolor przycisku Dalej na pomarańczowy. Diff: 1 linia. Rozumiem: 1.
+14. Zmień kolor przycisku Dalej na morski. Diff: 1 linia. Rozumiem: 1.
+15. Dodaj pasek postępu ustawiony na 40. Diff: 1 linia. Rozumiem: 1.

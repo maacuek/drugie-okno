@@ -16,5 +16,6 @@
         <TextBox Watermark="wpisz imie" />
         <CheckBox Content="zapamietaj mnie" Foreground="#F4E8C1" />
         <Slider Minimum="0" Maximum="100" Value="35" />
+        <ProgressBar Minimum="0" Maximum="100" Value="40" Height="8" />
     </StackPanel>
 </Window>
