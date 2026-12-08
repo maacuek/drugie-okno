@@ -1,0 +1,5 @@
+# drugie-okno
+
+Piętnaście zmian agenta. Każda linijka: prośba, liczba linijek diffa, ile z nich rozumiem.
+
+1. Zastąp napis w oknie wyśrodkowanym napisem „Warsztat” (tylko MainWindow.axaml). Diff: 2 linie. Rozumiem: 2.
