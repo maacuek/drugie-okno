@@ -5,6 +5,7 @@
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="okno.MainWindow"
         Title="Warsztat"
-        Width="420">
+        Width="420"
+        Height="560">
     <TextBlock Text="Warsztat" HorizontalAlignment="Center" />
 </Window>
