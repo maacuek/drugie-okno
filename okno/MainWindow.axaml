@@ -9,5 +9,5 @@
         Height="560"
         WindowStartupLocation="CenterScreen"
         Background="#1B3A4B">
-    <TextBlock Text="Warsztat" HorizontalAlignment="Center" FontSize="36" />
+    <TextBlock Text="Warsztat" HorizontalAlignment="Center" FontSize="36" Foreground="#F4E8C1" />
 </Window>
