@@ -6,3 +6,4 @@ Piętnaście zmian agenta. Każda linijka: prośba, liczba linijek diffa, ile z 
 2. Zmień tytuł okna na „Warsztat”. Diff: 2 linie. Rozumiem: 2.
 3. Ustaw szerokość okna na 420. Diff: 1 linia. Rozumiem: 1.
 4. Ustaw wysokość okna na 560. Diff: 1 linia. Rozumiem: 1.
+5. Uruchamiaj okno na środku ekranu. Diff: 1 linia. Rozumiem: 1.

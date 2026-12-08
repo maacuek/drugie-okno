@@ -6,6 +6,7 @@
         x:Class="okno.MainWindow"
         Title="Warsztat"
         Width="420"
-        Height="560">
+        Height="560"
+        WindowStartupLocation="CenterScreen">
     <TextBlock Text="Warsztat" HorizontalAlignment="Center" />
 </Window>
