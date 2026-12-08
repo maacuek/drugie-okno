@@ -7,6 +7,7 @@
         Title="Warsztat"
         Width="420"
         Height="560"
-        WindowStartupLocation="CenterScreen">
+        WindowStartupLocation="CenterScreen"
+        Background="#1B3A4B">
     <TextBlock Text="Warsztat" HorizontalAlignment="Center" />
 </Window>

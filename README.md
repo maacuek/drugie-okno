@@ -7,3 +7,4 @@ Piętnaście zmian agenta. Każda linijka: prośba, liczba linijek diffa, ile z 
 3. Ustaw szerokość okna na 420. Diff: 1 linia. Rozumiem: 1.
 4. Ustaw wysokość okna na 560. Diff: 1 linia. Rozumiem: 1.
 5. Uruchamiaj okno na środku ekranu. Diff: 1 linia. Rozumiem: 1.
+6. Zmień tło okna na ciemny niebieski. Diff: 1 linia. Rozumiem: 1.
