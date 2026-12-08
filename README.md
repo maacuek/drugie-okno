@@ -10,3 +10,4 @@ Piętnaście zmian agenta. Każda linijka: prośba, liczba linijek diffa, ile z 
 6. Zmień tło okna na ciemny niebieski. Diff: 1 linia. Rozumiem: 1.
 7. Powiększ czcionkę napisu Warsztat do 36. Diff: 1 linia. Rozumiem: 1.
 8. Zmień kolor napisu na jasny beż. Diff: 1 linia. Rozumiem: 1.
+9. Dodaj drugi napis „lekcja 2e” pod tytułem. Diff: 5 linii. Rozumiem: 5.

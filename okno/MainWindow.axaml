@@ -9,5 +9,8 @@
         Height="560"
         WindowStartupLocation="CenterScreen"
         Background="#1B3A4B">
-    <TextBlock Text="Warsztat" HorizontalAlignment="Center" FontSize="36" Foreground="#F4E8C1" />
+    <StackPanel VerticalAlignment="Center" Spacing="12" Margin="24">
+        <TextBlock Text="Warsztat" HorizontalAlignment="Center" FontSize="36" Foreground="#F4E8C1" />
+        <TextBlock Text="lekcja 2e" HorizontalAlignment="Center" Foreground="#C5D5C5" />
+    </StackPanel>
 </Window>
