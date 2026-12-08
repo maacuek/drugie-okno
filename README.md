@@ -13,3 +13,4 @@ Piętnaście zmian agenta. Każda linijka: prośba, liczba linijek diffa, ile z 
 9. Dodaj drugi napis „lekcja 2e” pod tytułem. Diff: 5 linii. Rozumiem: 5.
 10. Dodaj przycisk „Dalej” na środku. Diff: 1 linia. Rozumiem: 1.
 11. Dodaj pole tekstowe z podpowiedzią „wpisz imie”. Diff: 1 linia. Rozumiem: 1.
+12. Dodaj pole wyboru „zapamietaj mnie”. Diff: 1 linia. Rozumiem: 1.

@@ -14,5 +14,6 @@
         <TextBlock Text="lekcja 2e" HorizontalAlignment="Center" Foreground="#C5D5C5" />
         <Button Content="Dalej" HorizontalAlignment="Center" />
         <TextBox Watermark="wpisz imie" />
+        <CheckBox Content="zapamietaj mnie" Foreground="#F4E8C1" />
     </StackPanel>
 </Window>
