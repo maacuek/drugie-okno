@@ -13,5 +13,6 @@
         <TextBlock Text="Warsztat" HorizontalAlignment="Center" FontSize="36" Foreground="#F4E8C1" />
         <TextBlock Text="lekcja 2e" HorizontalAlignment="Center" Foreground="#C5D5C5" />
         <Button Content="Dalej" HorizontalAlignment="Center" />
+        <TextBox Watermark="wpisz imie" />
     </StackPanel>
 </Window>
